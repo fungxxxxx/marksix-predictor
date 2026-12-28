@@ -1,0 +1,606 @@
+{
+  "draw_id": "27/001",
+  "draw_date": "2027-01-02",
+  "seed_text": "六合彩順遂",
+  "history_draws": 821,
+  "backtest_draws": 200,
+  "ensemble_main": [
+    11,
+    13,
+    14,
+    34,
+    39,
+    41
+  ],
+  "ensemble_special": 42,
+  "ensemble_avg_hits": 0.8,
+  "random_expected_hits": 0.7347,
+  "top12": [
+    {
+      "number": 11,
+      "prob": 0.027818,
+      "color": "綠",
+      "element": "水"
+    },
+    {
+      "number": 14,
+      "prob": 0.0249,
+      "color": "藍",
+      "element": "金"
+    },
+    {
+      "number": 39,
+      "prob": 0.02398,
+      "color": "綠",
+      "element": "金"
+    },
+    {
+      "number": 41,
+      "prob": 0.023655,
+      "color": "藍",
+      "element": "水"
+    },
+    {
+      "number": 13,
+      "prob": 0.023591,
+      "color": "紅",
+      "element": "木"
+    },
+    {
+      "number": 34,
+      "prob": 0.023148,
+      "color": "紅",
+      "element": "金"
+    },
+    {
+      "number": 42,
+      "prob": 0.022952,
+      "color": "藍",
+      "element": "火"
+    },
+    {
+      "number": 37,
+      "prob": 0.022925,
+      "color": "藍",
+      "element": "火"
+    },
+    {
+      "number": 7,
+      "prob": 0.022666,
+      "color": "紅",
+      "element": "火"
+    },
+    {
+      "number": 17,
+      "prob": 0.022347,
+      "color": "綠",
+      "element": "火"
+    },
+    {
+      "number": 8,
+      "prob": 0.021931,
+      "color": "紅",
+      "element": "木"
+    },
+    {
+      "number": 18,
+      "prob": 0.021873,
+      "color": "紅",
+      "element": "木"
+    }
+  ],
+  "methods": [
+    {
+      "key": "time_series",
+      "name": "時間序列分析",
+      "category": "數理與AI",
+      "weight": 0.051006,
+      "avg_hits_top6": 0.785,
+      "top6": [
+        18,
+        25,
+        26,
+        33,
+        42,
+        46
+      ],
+      "note": "EWMA 短長動能平滑，前 3：[25, 26, 42]"
+    },
+    {
+      "key": "monte_carlo",
+      "name": "蒙地卡羅模擬",
+      "category": "數理與AI",
+      "weight": 0.050037,
+      "avg_hits_top6": 0.785,
+      "top6": [
+        11,
+        17,
+        18,
+        28,
+        31,
+        42
+      ],
+      "note": "模擬 20,000 次抽球，頻率最高：[11, 28, 31]"
+    },
+    {
+      "key": "game_theory",
+      "name": "博弈論",
+      "category": "數理與AI",
+      "weight": 0.049034,
+      "avg_hits_top6": 0.785,
+      "top6": [
+        34,
+        37,
+        41,
+        42,
+        44,
+        47
+      ],
+      "note": "反擁擠期望值策略 (低分獎風險)：[34, 44, 41]"
+    },
+    {
+      "key": "bayesian",
+      "name": "貝氏機率",
+      "category": "數理與AI",
+      "weight": 0.048884,
+      "avg_hits_top6": 0.78,
+      "top6": [
+        11,
+        17,
+        18,
+        28,
+        31,
+        42
+      ],
+      "note": "Dirichlet 先驗 α=1.5，後驗最高：[11, 28, 31]"
+    },
+    {
+      "key": "actuarial",
+      "name": "精算學",
+      "category": "數理與AI",
+      "weight": 0.043895,
+      "avg_hits_top6": 0.76,
+      "top6": [
+        7,
+        14,
+        16,
+        21,
+        30,
+        48
+      ],
+      "note": "信度係數 Z=0.97，風險率前 3：[16, 21, 48]"
+    },
+    {
+      "key": "ziwei",
+      "name": "紫微斗數",
+      "category": "東方術數",
+      "weight": 0.038605,
+      "avg_hits_top6": 0.795,
+      "top6": [
+        4,
+        8,
+        11,
+        12,
+        13,
+        14
+      ],
+      "note": "命宮寅，主星天同，四化焦點：[13, 8, 4]"
+    },
+    {
+      "key": "meihua",
+      "name": "梅花易數",
+      "category": "東方術數",
+      "weight": 0.037431,
+      "avg_hits_top6": 0.79,
+      "top6": [
+        9,
+        14,
+        17,
+        29,
+        39,
+        44
+      ],
+      "note": "上兌下坎 第4爻動，體「水」用「金」"
+    },
+    {
+      "key": "system_dynamics",
+      "name": "系統動力學",
+      "category": "數理與AI",
+      "weight": 0.035613,
+      "avg_hits_top6": 0.72,
+      "top6": [
+        6,
+        7,
+        14,
+        22,
+        30,
+        48
+      ],
+      "note": "存量-流量平衡模擬，高能量池前 3：[48, 7, 30]"
+    },
+    {
+      "key": "heluo",
+      "name": "河洛理數",
+      "category": "東方術數",
+      "weight": 0.033815,
+      "avg_hits_top6": 0.77,
+      "top6": [
+        4,
+        14,
+        24,
+        31,
+        34,
+        44
+      ],
+      "note": "天數17(乾) 地數14(坎)"
+    },
+    {
+      "key": "chenggu",
+      "name": "秤骨算命",
+      "category": "東方術數",
+      "weight": 0.033065,
+      "avg_hits_top6": 0.765,
+      "top6": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "note": "當期骨重 2兩8錢，共振中心 29"
+    },
+    {
+      "key": "ml_ridge",
+      "name": "AI／機器學習",
+      "category": "數理與AI",
+      "weight": 0.032265,
+      "avg_hits_top6": 0.695,
+      "top6": [
+        7,
+        14,
+        16,
+        22,
+        42,
+        49
+      ],
+      "note": "L2 嶺回歸在線訓練 (60 期樣本)，前 3：[42, 49, 16]"
+    },
+    {
+      "key": "tieban",
+      "name": "鐵板神數",
+      "category": "東方術數",
+      "weight": 0.032028,
+      "avg_hits_top6": 0.76,
+      "top6": [
+        5,
+        10,
+        11,
+        37,
+        43,
+        44
+      ],
+      "note": "皇極策數條文 #8780，映射號：[5, 10, 11, 37, 43, 44]"
+    },
+    {
+      "key": "life_path_numerology",
+      "name": "生命靈數",
+      "category": "西洋與世界曆法",
+      "weight": 0.031578,
+      "avg_hits_top6": 0.76,
+      "top6": [
+        5,
+        14,
+        23,
+        32,
+        38,
+        41
+      ],
+      "note": "當日生命靈數 5，日數 2"
+    },
+    {
+      "key": "electional_astrology",
+      "name": "擇日占星",
+      "category": "西洋與世界曆法",
+      "weight": 0.031394,
+      "avg_hits_top6": 0.755,
+      "top6": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "note": "擇日吉星 木:獅子 金:獅子"
+    },
+    {
+      "key": "daliuren",
+      "name": "大六壬",
+      "category": "東方術數",
+      "weight": 0.031324,
+      "avg_hits_top6": 0.755,
+      "top6": [
+        6,
+        18,
+        27,
+        30,
+        37,
+        42
+      ],
+      "note": "三傳：巳→巳→巳"
+    },
+    {
+      "key": "yoruba_ifa",
+      "name": "約魯巴伊法占卜",
+      "category": "西洋與世界曆法",
+      "weight": 0.030177,
+      "avg_hits_top6": 0.75,
+      "top6": [
+        1,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "note": "Odù Ifá #185: Ọ̀sá-Òtúúrúpọ̀n"
+    },
+    {
+      "key": "mundane_astrology",
+      "name": "世運占星",
+      "category": "西洋與世界曆法",
+      "weight": 0.029598,
+      "avg_hits_top6": 0.745,
+      "top6": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "note": "木土中點 77.0°，五外行星周期共振"
+    },
+    {
+      "key": "xiaoliuren",
+      "name": "小六壬",
+      "category": "東方術數",
+      "weight": 0.028206,
+      "avg_hits_top6": 0.73,
+      "top6": [
+        8,
+        13,
+        26,
+        31,
+        38,
+        43
+      ],
+      "note": "落宮：大安→留連→大安"
+    },
+    {
+      "key": "lingqian_jiaobei",
+      "name": "靈籤／擲筊",
+      "category": "東方術數",
+      "weight": 0.027958,
+      "avg_hits_top6": 0.735,
+      "top6": [
+        2,
+        7,
+        13,
+        18,
+        29,
+        40
+      ],
+      "note": "求得第 55 籤 (聖筊)"
+    },
+    {
+      "key": "gematria",
+      "name": "聖數占卜（Gematria）",
+      "category": "西洋與世界曆法",
+      "weight": 0.02637,
+      "avg_hits_top6": 0.73,
+      "top6": [
+        11,
+        13,
+        28,
+        38,
+        39,
+        41
+      ],
+      "note": "聖數總值 2479487，核心映射：[11, 13, 28, 39, 41]"
+    },
+    {
+      "key": "qizheng_siyu",
+      "name": "七政四餘",
+      "category": "東方術數",
+      "weight": 0.025646,
+      "avg_hits_top6": 0.715,
+      "top6": [
+        36,
+        38,
+        39,
+        40,
+        41,
+        44
+      ],
+      "note": "七政四餘宮度共振，當值元素「金」"
+    },
+    {
+      "key": "vedic_astrology",
+      "name": "吠陀占星",
+      "category": "西洋與世界曆法",
+      "weight": 0.025393,
+      "avg_hits_top6": 0.715,
+      "top6": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        39
+      ],
+      "note": "恆星黃道 月宿 #16，D9分盤 32.1°"
+    },
+    {
+      "key": "western_astrology",
+      "name": "西洋占星",
+      "category": "西洋與世界曆法",
+      "weight": 0.025103,
+      "avg_hits_top6": 0.71,
+      "top6": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        39
+      ],
+      "note": "回歸黃道 日:摩羯 月:天蠍"
+    },
+    {
+      "key": "liuyao",
+      "name": "六爻（文王卦）",
+      "category": "東方術數",
+      "weight": 0.025052,
+      "avg_hits_top6": 0.71,
+      "top6": [
+        1,
+        2,
+        42,
+        47,
+        48,
+        49
+      ],
+      "note": "本卦碼48→變卦碼16，動爻：[6]"
+    },
+    {
+      "key": "geomancy",
+      "name": "地占術（Geomancy）",
+      "category": "西洋與世界曆法",
+      "weight": 0.024945,
+      "avg_hits_top6": 0.715,
+      "top6": [
+        32,
+        37,
+        44,
+        46,
+        47,
+        48
+      ],
+      "note": "裁判卦：Rubeus"
+    },
+    {
+      "key": "maya_tzolkin",
+      "name": "瑪雅曆法（Tzolk'in）",
+      "category": "西洋與世界曆法",
+      "weight": 0.024129,
+      "avg_hits_top6": 0.71,
+      "top6": [
+        5,
+        7,
+        13,
+        36,
+        37,
+        38
+      ],
+      "note": "Kin 85｜調性 7｜紅蛇"
+    },
+    {
+      "key": "kabbalah",
+      "name": "卡巴拉生命之樹",
+      "category": "西洋與世界曆法",
+      "weight": 0.024068,
+      "avg_hits_top6": 0.71,
+      "top6": [
+        5,
+        15,
+        17,
+        25,
+        35,
+        45
+      ],
+      "note": "原質 Sephirah #5，路徑 Path #17"
+    },
+    {
+      "key": "qimen",
+      "name": "奇門遁甲",
+      "category": "東方術數",
+      "weight": 0.023278,
+      "avg_hits_top6": 0.69,
+      "top6": [
+        23,
+        34,
+        35,
+        41,
+        43,
+        44
+      ],
+      "note": "陽遁6局，值使「生門」，吉門宮位加權"
+    },
+    {
+      "key": "taiyi",
+      "name": "太乙神數",
+      "category": "東方術數",
+      "weight": 0.022968,
+      "avg_hits_top6": 0.695,
+      "top6": [
+        17,
+        18,
+        28,
+        29,
+        30,
+        31
+      ],
+      "note": "太乙第3宮，主算17 客算40 定算29"
+    },
+    {
+      "key": "bazi",
+      "name": "八字（四柱）",
+      "category": "東方術數",
+      "weight": 0.020651,
+      "avg_hits_top6": 0.675,
+      "top6": [
+        6,
+        8,
+        9,
+        33,
+        39,
+        48
+      ],
+      "note": "丙午年 庚子月 辛巳日 己亥時，日主「金」，調候補「木」"
+    },
+    {
+      "key": "cezi",
+      "name": "測字",
+      "category": "東方術數",
+      "weight": 0.019252,
+      "avg_hits_top6": 0.665,
+      "top6": [
+        9,
+        13,
+        21,
+        29,
+        34,
+        38
+      ],
+      "note": "測字「六合彩順遂」，字數5，主氣「金」"
+    },
+    {
+      "key": "horary_astrology",
+      "name": "卜卦占星",
+      "category": "西洋與世界曆法",
+      "weight": 0.017231,
+      "avg_hits_top6": 0.635,
+      "top6": [
+        23,
+        24,
+        25,
+        32,
+        33,
+        40
+      ],
+      "note": "上升點 171.4°，月亮相位映射"
+    }
+  ]
+}
