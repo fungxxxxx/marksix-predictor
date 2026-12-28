@@ -38,13 +38,23 @@ jobs:
           python build_pages.py --seed-text "六合彩順遂"
 
       - name: Commit and push updated data
+        id: commit_step
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/marksix_history.csv docs/data.json docs/index.html
           if git diff --staged --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "沒有新的資料變更，無需提交。"
           else
             git commit -m "chore: auto-update Mark Six history & Pages snapshot"
             git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Send Telegram notification
+        if: steps.commit_step.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python telegram_notify.py --no-fetch
