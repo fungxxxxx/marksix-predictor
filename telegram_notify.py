@@ -8,7 +8,7 @@ import os
 import sys
 import urllib.error
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Dict
 
@@ -104,6 +104,7 @@ def main() -> None:
     parser.add_argument("--draw-date", type=str, default="", help="指定目標日期 YYYY-MM-DD (例如 2027-01-02)")
     parser.add_argument("--label", type=str, default="", help="額外標註 (例如 新年金多寶)")
     parser.add_argument("--no-fetch", action="store_true", help="略過抓取最新公開歷史紀錄")
+    parser.add_argument("--only-if-tomorrow", action="store_true", help="僅當下一期攪珠日為明天 (香港時間) 時才發送")
     parser.add_argument("--dry-run", action="store_true", help="僅列印訊息，不實際發送")
     args = parser.parse_args()
 
@@ -135,6 +136,13 @@ def main() -> None:
         draw_dt = datetime.strptime(args.draw_date.strip(), "%Y-%m-%d").replace(hour=21, minute=30)
     else:
         draw_dt = inferred_dt
+    if args.only_if_tomorrow:
+        hkt = timezone(timedelta(hours=8))
+        tomorrow_hkt = (datetime.now(hkt) + timedelta(days=1)).date()
+        if draw_dt.date() != tomorrow_hkt:
+            print(f"下一期日期為 {draw_dt.date()}，並非明天 ({tomorrow_hkt})，本次略過發送。")
+            return
+
     ctx = DrawContext(draw_id=draw_id, draw_dt=draw_dt, seed_text=args.seed_text)
     report = run_walk_forward_and_predict(history, ctx, max_backtest_window=200)
     message = format_telegram_message(report, fetch_note)
