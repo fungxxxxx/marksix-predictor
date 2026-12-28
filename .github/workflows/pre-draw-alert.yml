@@ -1,0 +1,42 @@
+name: Pre-Draw Telegram Alert
+
+on:
+  schedule:
+    # 每日 12:00 UTC (香港時間 20:00) 檢查：若明天是攪珠日，就推送最有機率號碼至 Telegram
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+    inputs:
+      force_send:
+        description: "忽略日期檢查，立即發送測試通知"
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  pre-draw-notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip numpy pandas
+
+      - name: Send pre-draw top probability numbers to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.force_send }}" = "true" ]; then
+            python telegram_notify.py --label "開獎前一日提醒（手動測試）"
+          else
+            python telegram_notify.py --only-if-tomorrow --label "明日攪珠提醒"
+          fi
