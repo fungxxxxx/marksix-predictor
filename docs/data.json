@@ -1,0 +1,2163 @@
+{
+  "source_label": "本地真實 CSV (marksix_history.csv)｜新年金多寶",
+  "is_demo": false,
+  "draw_id": "27/001",
+  "draw_date": "2027-01-02",
+  "seed_text": "六合彩順遂",
+  "history_draws": 821,
+  "backtest_draws": 200,
+  "ensemble_avg_hits": 0.8,
+  "random_expected_hits": 0.7347,
+  "ensemble_main": [
+    {
+      "n": 11,
+      "prob": 0.027818,
+      "color": "綠",
+      "elem": "水"
+    },
+    {
+      "n": 13,
+      "prob": 0.023591,
+      "color": "紅",
+      "elem": "木"
+    },
+    {
+      "n": 14,
+      "prob": 0.0249,
+      "color": "藍",
+      "elem": "金"
+    },
+    {
+      "n": 34,
+      "prob": 0.023148,
+      "color": "紅",
+      "elem": "金"
+    },
+    {
+      "n": 39,
+      "prob": 0.02398,
+      "color": "綠",
+      "elem": "金"
+    },
+    {
+      "n": 41,
+      "prob": 0.023655,
+      "color": "藍",
+      "elem": "水"
+    }
+  ],
+  "ensemble_special": {
+    "n": 42,
+    "prob": 0.022952,
+    "color": "藍",
+    "elem": "火"
+  },
+  "top12": [
+    {
+      "n": 11,
+      "prob": 0.027818,
+      "color": "綠",
+      "elem": "水"
+    },
+    {
+      "n": 14,
+      "prob": 0.0249,
+      "color": "藍",
+      "elem": "金"
+    },
+    {
+      "n": 39,
+      "prob": 0.02398,
+      "color": "綠",
+      "elem": "金"
+    },
+    {
+      "n": 41,
+      "prob": 0.023655,
+      "color": "藍",
+      "elem": "水"
+    },
+    {
+      "n": 13,
+      "prob": 0.023591,
+      "color": "紅",
+      "elem": "木"
+    },
+    {
+      "n": 34,
+      "prob": 0.023148,
+      "color": "紅",
+      "elem": "金"
+    },
+    {
+      "n": 42,
+      "prob": 0.022952,
+      "color": "藍",
+      "elem": "火"
+    },
+    {
+      "n": 37,
+      "prob": 0.022925,
+      "color": "藍",
+      "elem": "火"
+    },
+    {
+      "n": 7,
+      "prob": 0.022666,
+      "color": "紅",
+      "elem": "火"
+    },
+    {
+      "n": 17,
+      "prob": 0.022347,
+      "color": "綠",
+      "elem": "火"
+    },
+    {
+      "n": 8,
+      "prob": 0.021931,
+      "color": "紅",
+      "elem": "木"
+    },
+    {
+      "n": 18,
+      "prob": 0.021873,
+      "color": "紅",
+      "elem": "木"
+    }
+  ],
+  "heatmap": [
+    {
+      "n": 1,
+      "prob": 0.017364,
+      "color": "紅",
+      "elem": "水"
+    },
+    {
+      "n": 2,
+      "prob": 0.018242,
+      "color": "紅",
+      "elem": "火"
+    },
+    {
+      "n": 3,
+      "prob": 0.016073,
+      "color": "藍",
+      "elem": "木"
+    },
+    {
+      "n": 4,
+      "prob": 0.020853,
+      "color": "藍",
+      "elem": "金"
+    },
+    {
+      "n": 5,
+      "prob": 0.021739,
+      "color": "綠",
+      "elem": "土"
+    },
+    {
+      "n": 6,
+      "prob": 0.020461,
+      "color": "綠",
+      "elem": "水"
+    },
+    {
+      "n": 7,
+      "prob": 0.022666,
+      "color": "紅",
+      "elem": "火"
+    },
+    {
+      "n": 8,
+      "prob": 0.021931,
+      "color": "紅",
+      "elem": "木"
+    },
+    {
+      "n": 9,
+      "prob": 0.020386,
+      "color": "藍",
+      "elem": "金"
+    },
+    {
+      "n": 10,
+      "prob": 0.018421,
+      "color": "藍",
+      "elem": "土"
+    },
+    {
+      "n": 11,
+      "prob": 0.027818,
+      "color": "綠",
+      "elem": "水"
+    },
+    {
+      "n": 12,
+      "prob": 0.016527,
+      "color": "紅",
+      "elem": "火"
+    },
+    {
+      "n": 13,
+      "prob": 0.023591,
+      "color": "紅",
+      "elem": "木"
+    },
+    {
+      "n": 14,
+      "prob": 0.0249,
+      "color": "藍",
+      "elem": "金"
+    },
+    {
+      "n": 15,
+      "prob": 0.018357,
+      "color": "藍",
+      "elem": "土"
+    },
+    {
+      "n": 16,
+      "prob": 0.019908,
+      "color": "綠",
+      "elem": "水"
+    },
+    {
+      "n": 17,
+      "prob": 0.022347,
+      "color": "綠",
+      "elem": "火"
+    },
+    {
+      "n": 18,
+      "prob": 0.021873,
+      "color": "紅",
+      "elem": "木"
+    },
+    {
+      "n": 19,
+      "prob": 0.020097,
+      "color": "紅",
+      "elem": "金"
+    },
+    {
+      "n": 20,
+      "prob": 0.019824,
+      "color": "藍",
+      "elem": "土"
+    },
+    {
+      "n": 21,
+      "prob": 0.021116,
+      "color": "綠",
+      "elem": "水"
+    },
+    {
+      "n": 22,
+      "prob": 0.017685,
+      "color": "綠",
+      "elem": "火"
+    },
+    {
+      "n": 23,
+      "prob": 0.019064,
+      "color": "紅",
+      "elem": "木"
+    },
+    {
+      "n": 24,
+      "prob": 0.017902,
+      "color": "紅",
+      "elem": "金"
+    },
+    {
+      "n": 25,
+      "prob": 0.020678,
+      "color": "藍",
+      "elem": "土"
+    },
+    {
+      "n": 26,
+      "prob": 0.020197,
+      "color": "藍",
+      "elem": "水"
+    },
+    {
+      "n": 27,
+      "prob": 0.016131,
+      "color": "綠",
+      "elem": "火"
+    },
+    {
+      "n": 28,
+      "prob": 0.020655,
+      "color": "綠",
+      "elem": "木"
+    },
+    {
+      "n": 29,
+      "prob": 0.021422,
+      "color": "紅",
+      "elem": "金"
+    },
+    {
+      "n": 30,
+      "prob": 0.019069,
+      "color": "紅",
+      "elem": "土"
+    },
+    {
+      "n": 31,
+      "prob": 0.021358,
+      "color": "藍",
+      "elem": "水"
+    },
+    {
+      "n": 32,
+      "prob": 0.021188,
+      "color": "綠",
+      "elem": "火"
+    },
+    {
+      "n": 33,
+      "prob": 0.018437,
+      "color": "綠",
+      "elem": "木"
+    },
+    {
+      "n": 34,
+      "prob": 0.023148,
+      "color": "紅",
+      "elem": "金"
+    },
+    {
+      "n": 35,
+      "prob": 0.021535,
+      "color": "紅",
+      "elem": "土"
+    },
+    {
+      "n": 36,
+      "prob": 0.019524,
+      "color": "藍",
+      "elem": "水"
+    },
+    {
+      "n": 37,
+      "prob": 0.022925,
+      "color": "藍",
+      "elem": "火"
+    },
+    {
+      "n": 38,
+      "prob": 0.01953,
+      "color": "綠",
+      "elem": "木"
+    },
+    {
+      "n": 39,
+      "prob": 0.02398,
+      "color": "綠",
+      "elem": "金"
+    },
+    {
+      "n": 40,
+      "prob": 0.019804,
+      "color": "紅",
+      "elem": "土"
+    },
+    {
+      "n": 41,
+      "prob": 0.023655,
+      "color": "藍",
+      "elem": "水"
+    },
+    {
+      "n": 42,
+      "prob": 0.022952,
+      "color": "藍",
+      "elem": "火"
+    },
+    {
+      "n": 43,
+      "prob": 0.019472,
+      "color": "綠",
+      "elem": "木"
+    },
+    {
+      "n": 44,
+      "prob": 0.020167,
+      "color": "綠",
+      "elem": "金"
+    },
+    {
+      "n": 45,
+      "prob": 0.018459,
+      "color": "紅",
+      "elem": "土"
+    },
+    {
+      "n": 46,
+      "prob": 0.019544,
+      "color": "紅",
+      "elem": "水"
+    },
+    {
+      "n": 47,
+      "prob": 0.019615,
+      "color": "藍",
+      "elem": "火"
+    },
+    {
+      "n": 48,
+      "prob": 0.019205,
+      "color": "藍",
+      "elem": "木"
+    },
+    {
+      "n": 49,
+      "prob": 0.018205,
+      "color": "綠",
+      "elem": "金"
+    }
+  ],
+  "category_weights": [
+    {
+      "category": "東方術數",
+      "weight": 0.3993
+    },
+    {
+      "category": "數理與AI",
+      "weight": 0.3107
+    },
+    {
+      "category": "西洋與世界曆法",
+      "weight": 0.29
+    }
+  ],
+  "methods": [
+    {
+      "key": "time_series",
+      "name": "時間序列分析",
+      "category": "數理與AI",
+      "weight": 0.051006,
+      "avg_hits_top6": 0.785,
+      "top6": [
+        {
+          "n": 18,
+          "color": "紅"
+        },
+        {
+          "n": 25,
+          "color": "藍"
+        },
+        {
+          "n": 26,
+          "color": "藍"
+        },
+        {
+          "n": 33,
+          "color": "綠"
+        },
+        {
+          "n": 42,
+          "color": "藍"
+        },
+        {
+          "n": 46,
+          "color": "紅"
+        }
+      ],
+      "note": "EWMA 短長動能平滑，前 3：[25, 26, 42]"
+    },
+    {
+      "key": "monte_carlo",
+      "name": "蒙地卡羅模擬",
+      "category": "數理與AI",
+      "weight": 0.050037,
+      "avg_hits_top6": 0.785,
+      "top6": [
+        {
+          "n": 11,
+          "color": "綠"
+        },
+        {
+          "n": 17,
+          "color": "綠"
+        },
+        {
+          "n": 18,
+          "color": "紅"
+        },
+        {
+          "n": 28,
+          "color": "綠"
+        },
+        {
+          "n": 31,
+          "color": "藍"
+        },
+        {
+          "n": 42,
+          "color": "藍"
+        }
+      ],
+      "note": "模擬 20,000 次抽球，頻率最高：[11, 28, 31]"
+    },
+    {
+      "key": "game_theory",
+      "name": "博弈論",
+      "category": "數理與AI",
+      "weight": 0.049034,
+      "avg_hits_top6": 0.785,
+      "top6": [
+        {
+          "n": 34,
+          "color": "紅"
+        },
+        {
+          "n": 37,
+          "color": "藍"
+        },
+        {
+          "n": 41,
+          "color": "藍"
+        },
+        {
+          "n": 42,
+          "color": "藍"
+        },
+        {
+          "n": 44,
+          "color": "綠"
+        },
+        {
+          "n": 47,
+          "color": "藍"
+        }
+      ],
+      "note": "反擁擠期望值策略 (低分獎風險)：[34, 44, 41]"
+    },
+    {
+      "key": "bayesian",
+      "name": "貝氏機率",
+      "category": "數理與AI",
+      "weight": 0.048884,
+      "avg_hits_top6": 0.78,
+      "top6": [
+        {
+          "n": 11,
+          "color": "綠"
+        },
+        {
+          "n": 17,
+          "color": "綠"
+        },
+        {
+          "n": 18,
+          "color": "紅"
+        },
+        {
+          "n": 28,
+          "color": "綠"
+        },
+        {
+          "n": 31,
+          "color": "藍"
+        },
+        {
+          "n": 42,
+          "color": "藍"
+        }
+      ],
+      "note": "Dirichlet 先驗 α=1.5，後驗最高：[11, 28, 31]"
+    },
+    {
+      "key": "actuarial",
+      "name": "精算學",
+      "category": "數理與AI",
+      "weight": 0.043895,
+      "avg_hits_top6": 0.76,
+      "top6": [
+        {
+          "n": 7,
+          "color": "紅"
+        },
+        {
+          "n": 14,
+          "color": "藍"
+        },
+        {
+          "n": 16,
+          "color": "綠"
+        },
+        {
+          "n": 21,
+          "color": "綠"
+        },
+        {
+          "n": 30,
+          "color": "紅"
+        },
+        {
+          "n": 48,
+          "color": "藍"
+        }
+      ],
+      "note": "信度係數 Z=0.97，風險率前 3：[16, 21, 48]"
+    },
+    {
+      "key": "ziwei",
+      "name": "紫微斗數",
+      "category": "東方術數",
+      "weight": 0.038605,
+      "avg_hits_top6": 0.795,
+      "top6": [
+        {
+          "n": 4,
+          "color": "藍"
+        },
+        {
+          "n": 8,
+          "color": "紅"
+        },
+        {
+          "n": 11,
+          "color": "綠"
+        },
+        {
+          "n": 12,
+          "color": "紅"
+        },
+        {
+          "n": 13,
+          "color": "紅"
+        },
+        {
+          "n": 14,
+          "color": "藍"
+        }
+      ],
+      "note": "命宮寅，主星天同，四化焦點：[13, 8, 4]"
+    },
+    {
+      "key": "meihua",
+      "name": "梅花易數",
+      "category": "東方術數",
+      "weight": 0.037431,
+      "avg_hits_top6": 0.79,
+      "top6": [
+        {
+          "n": 9,
+          "color": "藍"
+        },
+        {
+          "n": 14,
+          "color": "藍"
+        },
+        {
+          "n": 17,
+          "color": "綠"
+        },
+        {
+          "n": 29,
+          "color": "紅"
+        },
+        {
+          "n": 39,
+          "color": "綠"
+        },
+        {
+          "n": 44,
+          "color": "綠"
+        }
+      ],
+      "note": "上兌下坎 第4爻動，體「水」用「金」"
+    },
+    {
+      "key": "system_dynamics",
+      "name": "系統動力學",
+      "category": "數理與AI",
+      "weight": 0.035613,
+      "avg_hits_top6": 0.72,
+      "top6": [
+        {
+          "n": 6,
+          "color": "綠"
+        },
+        {
+          "n": 7,
+          "color": "紅"
+        },
+        {
+          "n": 14,
+          "color": "藍"
+        },
+        {
+          "n": 22,
+          "color": "綠"
+        },
+        {
+          "n": 30,
+          "color": "紅"
+        },
+        {
+          "n": 48,
+          "color": "藍"
+        }
+      ],
+      "note": "存量-流量平衡模擬，高能量池前 3：[48, 7, 30]"
+    },
+    {
+      "key": "heluo",
+      "name": "河洛理數",
+      "category": "東方術數",
+      "weight": 0.033815,
+      "avg_hits_top6": 0.77,
+      "top6": [
+        {
+          "n": 4,
+          "color": "藍"
+        },
+        {
+          "n": 14,
+          "color": "藍"
+        },
+        {
+          "n": 24,
+          "color": "紅"
+        },
+        {
+          "n": 31,
+          "color": "藍"
+        },
+        {
+          "n": 34,
+          "color": "紅"
+        },
+        {
+          "n": 44,
+          "color": "綠"
+        }
+      ],
+      "note": "天數17(乾) 地數14(坎)"
+    },
+    {
+      "key": "chenggu",
+      "name": "秤骨算命",
+      "category": "東方術數",
+      "weight": 0.033065,
+      "avg_hits_top6": 0.765,
+      "top6": [
+        {
+          "n": 27,
+          "color": "綠"
+        },
+        {
+          "n": 28,
+          "color": "綠"
+        },
+        {
+          "n": 29,
+          "color": "紅"
+        },
+        {
+          "n": 30,
+          "color": "紅"
+        },
+        {
+          "n": 31,
+          "color": "藍"
+        },
+        {
+          "n": 32,
+          "color": "綠"
+        }
+      ],
+      "note": "當期骨重 2兩8錢，共振中心 29"
+    },
+    {
+      "key": "ml_ridge",
+      "name": "AI／機器學習",
+      "category": "數理與AI",
+      "weight": 0.032265,
+      "avg_hits_top6": 0.695,
+      "top6": [
+        {
+          "n": 7,
+          "color": "紅"
+        },
+        {
+          "n": 14,
+          "color": "藍"
+        },
+        {
+          "n": 16,
+          "color": "綠"
+        },
+        {
+          "n": 22,
+          "color": "綠"
+        },
+        {
+          "n": 42,
+          "color": "藍"
+        },
+        {
+          "n": 49,
+          "color": "綠"
+        }
+      ],
+      "note": "L2 嶺回歸在線訓練 (60 期樣本)，前 3：[42, 49, 16]"
+    },
+    {
+      "key": "tieban",
+      "name": "鐵板神數",
+      "category": "東方術數",
+      "weight": 0.032028,
+      "avg_hits_top6": 0.76,
+      "top6": [
+        {
+          "n": 5,
+          "color": "綠"
+        },
+        {
+          "n": 10,
+          "color": "藍"
+        },
+        {
+          "n": 11,
+          "color": "綠"
+        },
+        {
+          "n": 37,
+          "color": "藍"
+        },
+        {
+          "n": 43,
+          "color": "綠"
+        },
+        {
+          "n": 44,
+          "color": "綠"
+        }
+      ],
+      "note": "皇極策數條文 #8780，映射號：[5, 10, 11, 37, 43, 44]"
+    },
+    {
+      "key": "life_path_numerology",
+      "name": "生命靈數",
+      "category": "西洋與世界曆法",
+      "weight": 0.031578,
+      "avg_hits_top6": 0.76,
+      "top6": [
+        {
+          "n": 5,
+          "color": "綠"
+        },
+        {
+          "n": 14,
+          "color": "藍"
+        },
+        {
+          "n": 23,
+          "color": "紅"
+        },
+        {
+          "n": 32,
+          "color": "綠"
+        },
+        {
+          "n": 38,
+          "color": "綠"
+        },
+        {
+          "n": 41,
+          "color": "藍"
+        }
+      ],
+      "note": "當日生命靈數 5，日數 2"
+    },
+    {
+      "key": "electional_astrology",
+      "name": "擇日占星",
+      "category": "西洋與世界曆法",
+      "weight": 0.031394,
+      "avg_hits_top6": 0.755,
+      "top6": [
+        {
+          "n": 18,
+          "color": "紅"
+        },
+        {
+          "n": 19,
+          "color": "紅"
+        },
+        {
+          "n": 20,
+          "color": "藍"
+        },
+        {
+          "n": 21,
+          "color": "綠"
+        },
+        {
+          "n": 22,
+          "color": "綠"
+        },
+        {
+          "n": 23,
+          "color": "紅"
+        }
+      ],
+      "note": "擇日吉星 木:獅子 金:獅子"
+    },
+    {
+      "key": "daliuren",
+      "name": "大六壬",
+      "category": "東方術數",
+      "weight": 0.031324,
+      "avg_hits_top6": 0.755,
+      "top6": [
+        {
+          "n": 6,
+          "color": "綠"
+        },
+        {
+          "n": 18,
+          "color": "紅"
+        },
+        {
+          "n": 27,
+          "color": "綠"
+        },
+        {
+          "n": 30,
+          "color": "紅"
+        },
+        {
+          "n": 37,
+          "color": "藍"
+        },
+        {
+          "n": 42,
+          "color": "藍"
+        }
+      ],
+      "note": "三傳：巳→巳→巳"
+    },
+    {
+      "key": "yoruba_ifa",
+      "name": "約魯巴伊法占卜",
+      "category": "西洋與世界曆法",
+      "weight": 0.030177,
+      "avg_hits_top6": 0.75,
+      "top6": [
+        {
+          "n": 1,
+          "color": "紅"
+        },
+        {
+          "n": 37,
+          "color": "藍"
+        },
+        {
+          "n": 38,
+          "color": "綠"
+        },
+        {
+          "n": 39,
+          "color": "綠"
+        },
+        {
+          "n": 40,
+          "color": "紅"
+        },
+        {
+          "n": 41,
+          "color": "藍"
+        }
+      ],
+      "note": "Odù Ifá #185: Ọ̀sá-Òtúúrúpọ̀n"
+    },
+    {
+      "key": "mundane_astrology",
+      "name": "世運占星",
+      "category": "西洋與世界曆法",
+      "weight": 0.029598,
+      "avg_hits_top6": 0.745,
+      "top6": [
+        {
+          "n": 5,
+          "color": "綠"
+        },
+        {
+          "n": 6,
+          "color": "綠"
+        },
+        {
+          "n": 7,
+          "color": "紅"
+        },
+        {
+          "n": 8,
+          "color": "紅"
+        },
+        {
+          "n": 9,
+          "color": "藍"
+        },
+        {
+          "n": 10,
+          "color": "藍"
+        }
+      ],
+      "note": "木土中點 77.0°，五外行星周期共振"
+    },
+    {
+      "key": "xiaoliuren",
+      "name": "小六壬",
+      "category": "東方術數",
+      "weight": 0.028206,
+      "avg_hits_top6": 0.73,
+      "top6": [
+        {
+          "n": 8,
+          "color": "紅"
+        },
+        {
+          "n": 13,
+          "color": "紅"
+        },
+        {
+          "n": 26,
+          "color": "藍"
+        },
+        {
+          "n": 31,
+          "color": "藍"
+        },
+        {
+          "n": 38,
+          "color": "綠"
+        },
+        {
+          "n": 43,
+          "color": "綠"
+        }
+      ],
+      "note": "落宮：大安→留連→大安"
+    },
+    {
+      "key": "lingqian_jiaobei",
+      "name": "靈籤／擲筊",
+      "category": "東方術數",
+      "weight": 0.027958,
+      "avg_hits_top6": 0.735,
+      "top6": [
+        {
+          "n": 2,
+          "color": "紅"
+        },
+        {
+          "n": 7,
+          "color": "紅"
+        },
+        {
+          "n": 13,
+          "color": "紅"
+        },
+        {
+          "n": 18,
+          "color": "紅"
+        },
+        {
+          "n": 29,
+          "color": "紅"
+        },
+        {
+          "n": 40,
+          "color": "紅"
+        }
+      ],
+      "note": "求得第 55 籤 (聖筊)"
+    },
+    {
+      "key": "gematria",
+      "name": "聖數占卜（Gematria）",
+      "category": "西洋與世界曆法",
+      "weight": 0.02637,
+      "avg_hits_top6": 0.73,
+      "top6": [
+        {
+          "n": 11,
+          "color": "綠"
+        },
+        {
+          "n": 13,
+          "color": "紅"
+        },
+        {
+          "n": 28,
+          "color": "綠"
+        },
+        {
+          "n": 38,
+          "color": "綠"
+        },
+        {
+          "n": 39,
+          "color": "綠"
+        },
+        {
+          "n": 41,
+          "color": "藍"
+        }
+      ],
+      "note": "聖數總值 2479487，核心映射：[11, 13, 28, 39, 41]"
+    },
+    {
+      "key": "qizheng_siyu",
+      "name": "七政四餘",
+      "category": "東方術數",
+      "weight": 0.025646,
+      "avg_hits_top6": 0.715,
+      "top6": [
+        {
+          "n": 36,
+          "color": "藍"
+        },
+        {
+          "n": 38,
+          "color": "綠"
+        },
+        {
+          "n": 39,
+          "color": "綠"
+        },
+        {
+          "n": 40,
+          "color": "紅"
+        },
+        {
+          "n": 41,
+          "color": "藍"
+        },
+        {
+          "n": 44,
+          "color": "綠"
+        }
+      ],
+      "note": "七政四餘宮度共振，當值元素「金」"
+    },
+    {
+      "key": "vedic_astrology",
+      "name": "吠陀占星",
+      "category": "西洋與世界曆法",
+      "weight": 0.025393,
+      "avg_hits_top6": 0.715,
+      "top6": [
+        {
+          "n": 28,
+          "color": "綠"
+        },
+        {
+          "n": 29,
+          "color": "紅"
+        },
+        {
+          "n": 30,
+          "color": "紅"
+        },
+        {
+          "n": 31,
+          "color": "藍"
+        },
+        {
+          "n": 32,
+          "color": "綠"
+        },
+        {
+          "n": 39,
+          "color": "綠"
+        }
+      ],
+      "note": "恆星黃道 月宿 #16，D9分盤 32.1°"
+    },
+    {
+      "key": "western_astrology",
+      "name": "西洋占星",
+      "category": "西洋與世界曆法",
+      "weight": 0.025103,
+      "avg_hits_top6": 0.71,
+      "top6": [
+        {
+          "n": 17,
+          "color": "綠"
+        },
+        {
+          "n": 18,
+          "color": "紅"
+        },
+        {
+          "n": 19,
+          "color": "紅"
+        },
+        {
+          "n": 20,
+          "color": "藍"
+        },
+        {
+          "n": 21,
+          "color": "綠"
+        },
+        {
+          "n": 39,
+          "color": "綠"
+        }
+      ],
+      "note": "回歸黃道 日:摩羯 月:天蠍"
+    },
+    {
+      "key": "liuyao",
+      "name": "六爻（文王卦）",
+      "category": "東方術數",
+      "weight": 0.025052,
+      "avg_hits_top6": 0.71,
+      "top6": [
+        {
+          "n": 1,
+          "color": "紅"
+        },
+        {
+          "n": 2,
+          "color": "紅"
+        },
+        {
+          "n": 42,
+          "color": "藍"
+        },
+        {
+          "n": 47,
+          "color": "藍"
+        },
+        {
+          "n": 48,
+          "color": "藍"
+        },
+        {
+          "n": 49,
+          "color": "綠"
+        }
+      ],
+      "note": "本卦碼48→變卦碼16，動爻：[6]"
+    },
+    {
+      "key": "geomancy",
+      "name": "地占術（Geomancy）",
+      "category": "西洋與世界曆法",
+      "weight": 0.024945,
+      "avg_hits_top6": 0.715,
+      "top6": [
+        {
+          "n": 32,
+          "color": "綠"
+        },
+        {
+          "n": 37,
+          "color": "藍"
+        },
+        {
+          "n": 44,
+          "color": "綠"
+        },
+        {
+          "n": 46,
+          "color": "紅"
+        },
+        {
+          "n": 47,
+          "color": "藍"
+        },
+        {
+          "n": 48,
+          "color": "藍"
+        }
+      ],
+      "note": "裁判卦：Rubeus"
+    },
+    {
+      "key": "maya_tzolkin",
+      "name": "瑪雅曆法（Tzolk'in）",
+      "category": "西洋與世界曆法",
+      "weight": 0.024129,
+      "avg_hits_top6": 0.71,
+      "top6": [
+        {
+          "n": 5,
+          "color": "綠"
+        },
+        {
+          "n": 7,
+          "color": "紅"
+        },
+        {
+          "n": 13,
+          "color": "紅"
+        },
+        {
+          "n": 36,
+          "color": "藍"
+        },
+        {
+          "n": 37,
+          "color": "藍"
+        },
+        {
+          "n": 38,
+          "color": "綠"
+        }
+      ],
+      "note": "Kin 85｜調性 7｜紅蛇"
+    },
+    {
+      "key": "kabbalah",
+      "name": "卡巴拉生命之樹",
+      "category": "西洋與世界曆法",
+      "weight": 0.024068,
+      "avg_hits_top6": 0.71,
+      "top6": [
+        {
+          "n": 5,
+          "color": "綠"
+        },
+        {
+          "n": 15,
+          "color": "藍"
+        },
+        {
+          "n": 17,
+          "color": "綠"
+        },
+        {
+          "n": 25,
+          "color": "藍"
+        },
+        {
+          "n": 35,
+          "color": "紅"
+        },
+        {
+          "n": 45,
+          "color": "紅"
+        }
+      ],
+      "note": "原質 Sephirah #5，路徑 Path #17"
+    },
+    {
+      "key": "qimen",
+      "name": "奇門遁甲",
+      "category": "東方術數",
+      "weight": 0.023278,
+      "avg_hits_top6": 0.69,
+      "top6": [
+        {
+          "n": 23,
+          "color": "紅"
+        },
+        {
+          "n": 34,
+          "color": "紅"
+        },
+        {
+          "n": 35,
+          "color": "紅"
+        },
+        {
+          "n": 41,
+          "color": "藍"
+        },
+        {
+          "n": 43,
+          "color": "綠"
+        },
+        {
+          "n": 44,
+          "color": "綠"
+        }
+      ],
+      "note": "陽遁6局，值使「生門」，吉門宮位加權"
+    },
+    {
+      "key": "taiyi",
+      "name": "太乙神數",
+      "category": "東方術數",
+      "weight": 0.022968,
+      "avg_hits_top6": 0.695,
+      "top6": [
+        {
+          "n": 17,
+          "color": "綠"
+        },
+        {
+          "n": 18,
+          "color": "紅"
+        },
+        {
+          "n": 28,
+          "color": "綠"
+        },
+        {
+          "n": 29,
+          "color": "紅"
+        },
+        {
+          "n": 30,
+          "color": "紅"
+        },
+        {
+          "n": 31,
+          "color": "藍"
+        }
+      ],
+      "note": "太乙第3宮，主算17 客算40 定算29"
+    },
+    {
+      "key": "bazi",
+      "name": "八字（四柱）",
+      "category": "東方術數",
+      "weight": 0.020651,
+      "avg_hits_top6": 0.675,
+      "top6": [
+        {
+          "n": 6,
+          "color": "綠"
+        },
+        {
+          "n": 8,
+          "color": "紅"
+        },
+        {
+          "n": 9,
+          "color": "藍"
+        },
+        {
+          "n": 33,
+          "color": "綠"
+        },
+        {
+          "n": 39,
+          "color": "綠"
+        },
+        {
+          "n": 48,
+          "color": "藍"
+        }
+      ],
+      "note": "丙午年 庚子月 辛巳日 己亥時，日主「金」，調候補「木」"
+    },
+    {
+      "key": "cezi",
+      "name": "測字",
+      "category": "東方術數",
+      "weight": 0.019252,
+      "avg_hits_top6": 0.665,
+      "top6": [
+        {
+          "n": 9,
+          "color": "藍"
+        },
+        {
+          "n": 13,
+          "color": "紅"
+        },
+        {
+          "n": 21,
+          "color": "綠"
+        },
+        {
+          "n": 29,
+          "color": "紅"
+        },
+        {
+          "n": 34,
+          "color": "紅"
+        },
+        {
+          "n": 38,
+          "color": "綠"
+        }
+      ],
+      "note": "測字「六合彩順遂」，字數5，主氣「金」"
+    },
+    {
+      "key": "horary_astrology",
+      "name": "卜卦占星",
+      "category": "西洋與世界曆法",
+      "weight": 0.017231,
+      "avg_hits_top6": 0.635,
+      "top6": [
+        {
+          "n": 23,
+          "color": "紅"
+        },
+        {
+          "n": 24,
+          "color": "紅"
+        },
+        {
+          "n": 25,
+          "color": "藍"
+        },
+        {
+          "n": 32,
+          "color": "綠"
+        },
+        {
+          "n": 33,
+          "color": "綠"
+        },
+        {
+          "n": 40,
+          "color": "紅"
+        }
+      ],
+      "note": "上升點 171.4°，月亮相位映射"
+    }
+  ],
+  "recent_draws": [
+    {
+      "draw_id": "26/137",
+      "draw_date": "2026-12-27",
+      "main": [
+        {
+          "n": 1,
+          "color": "紅",
+          "elem": "水"
+        },
+        {
+          "n": 3,
+          "color": "藍",
+          "elem": "木"
+        },
+        {
+          "n": 17,
+          "color": "綠",
+          "elem": "火"
+        },
+        {
+          "n": 25,
+          "color": "藍",
+          "elem": "土"
+        },
+        {
+          "n": 26,
+          "color": "藍",
+          "elem": "水"
+        },
+        {
+          "n": 33,
+          "color": "綠",
+          "elem": "木"
+        }
+      ],
+      "special": {
+        "n": 11,
+        "color": "綠",
+        "elem": "水"
+      },
+      "source": "public_github_csv"
+    },
+    {
+      "draw_id": "26/136",
+      "draw_date": "2026-12-24",
+      "main": [
+        {
+          "n": 8,
+          "color": "紅",
+          "elem": "木"
+        },
+        {
+          "n": 24,
+          "color": "紅",
+          "elem": "金"
+        },
+        {
+          "n": 26,
+          "color": "藍",
+          "elem": "水"
+        },
+        {
+          "n": 27,
+          "color": "綠",
+          "elem": "火"
+        },
+        {
+          "n": 40,
+          "color": "紅",
+          "elem": "土"
+        },
+        {
+          "n": 46,
+          "color": "紅",
+          "elem": "水"
+        }
+      ],
+      "special": {
+        "n": 39,
+        "color": "綠",
+        "elem": "金"
+      },
+      "source": "public_github_csv"
+    },
+    {
+      "draw_id": "26/135",
+      "draw_date": "2026-12-22",
+      "main": [
+        {
+          "n": 2,
+          "color": "紅",
+          "elem": "火"
+        },
+        {
+          "n": 19,
+          "color": "紅",
+          "elem": "金"
+        },
+        {
+          "n": 25,
+          "color": "藍",
+          "elem": "土"
+        },
+        {
+          "n": 29,
+          "color": "紅",
+          "elem": "金"
+        },
+        {
+          "n": 33,
+          "color": "綠",
+          "elem": "木"
+        },
+        {
+          "n": 42,
+          "color": "藍",
+          "elem": "火"
+        }
+      ],
+      "special": {
+        "n": 15,
+        "color": "藍",
+        "elem": "土"
+      },
+      "source": "public_github_csv"
+    },
+    {
+      "draw_id": "26/134",
+      "draw_date": "2026-12-19",
+      "main": [
+        {
+          "n": 4,
+          "color": "藍",
+          "elem": "金"
+        },
+        {
+          "n": 18,
+          "color": "紅",
+          "elem": "木"
+        },
+        {
+          "n": 19,
+          "color": "紅",
+          "elem": "金"
+        },
+        {
+          "n": 38,
+          "color": "綠",
+          "elem": "木"
+        },
+        {
+          "n": 39,
+          "color": "綠",
+          "elem": "金"
+        },
+        {
+          "n": 42,
+          "color": "藍",
+          "elem": "火"
+        }
+      ],
+      "special": {
+        "n": 17,
+        "color": "綠",
+        "elem": "火"
+      },
+      "source": "public_github_csv"
+    },
+    {
+      "draw_id": "26/133",
+      "draw_date": "2026-12-17",
+      "main": [
+        {
+          "n": 9,
+          "color": "藍",
+          "elem": "金"
+        },
+        {
+          "n": 35,
+          "color": "紅",
+          "elem": "土"
+        },
+        {
+          "n": 37,
+          "color": "藍",
+          "elem": "火"
+        },
+        {
+          "n": 42,
+          "color": "藍",
+          "elem": "火"
+        },
+        {
+          "n": 44,
+          "color": "綠",
+          "elem": "金"
+        },
+        {
+          "n": 46,
+          "color": "紅",
+          "elem": "水"
+        }
+      ],
+      "special": {
+        "n": 43,
+        "color": "綠",
+        "elem": "木"
+      },
+      "source": "public_github_csv"
+    },
+    {
+      "draw_id": "26/132",
+      "draw_date": "2026-12-15",
+      "main": [
+        {
+          "n": 5,
+          "color": "綠",
+          "elem": "土"
+        },
+        {
+          "n": 12,
+          "color": "紅",
+          "elem": "火"
+        },
+        {
+          "n": 23,
+          "color": "紅",
+          "elem": "木"
+        },
+        {
+          "n": 26,
+          "color": "藍",
+          "elem": "水"
+        },
+        {
+          "n": 45,
+          "color": "紅",
+          "elem": "土"
+        },
+        {
+          "n": 46,
+          "color": "紅",
+          "elem": "水"
+        }
+      ],
+      "special": {
+        "n": 13,
+        "color": "紅",
+        "elem": "木"
+      },
+      "source": "public_github_csv"
+    },
+    {
+      "draw_id": "26/131",
+      "draw_date": "2026-12-12",
+      "main": [
+        {
+          "n": 4,
+          "color": "藍",
+          "elem": "金"
+        },
+        {
+          "n": 13,
+          "color": "紅",
+          "elem": "木"
+        },
+        {
+          "n": 18,
+          "color": "紅",
+          "elem": "木"
+        },
+        {
+          "n": 36,
+          "color": "藍",
+          "elem": "水"
+        },
+        {
+          "n": 39,
+          "color": "綠",
+          "elem": "金"
+        },
+        {
+          "n": 47,
+          "color": "藍",
+          "elem": "火"
+        }
+      ],
+      "special": {
+        "n": 11,
+        "color": "綠",
+        "elem": "水"
+      },
+      "source": "public_github_csv"
+    },
+    {
+      "draw_id": "26/130",
+      "draw_date": "2026-12-10",
+      "main": [
+        {
+          "n": 11,
+          "color": "綠",
+          "elem": "水"
+        },
+        {
+          "n": 15,
+          "color": "藍",
+          "elem": "土"
+        },
+        {
+          "n": 25,
+          "color": "藍",
+          "elem": "土"
+        },
+        {
+          "n": 28,
+          "color": "綠",
+          "elem": "木"
+        },
+        {
+          "n": 31,
+          "color": "藍",
+          "elem": "水"
+        },
+        {
+          "n": 32,
+          "color": "綠",
+          "elem": "火"
+        }
+      ],
+      "special": {
+        "n": 44,
+        "color": "綠",
+        "elem": "金"
+      },
+      "source": "public_github_csv"
+    },
+    {
+      "draw_id": "26/129",
+      "draw_date": "2026-12-08",
+      "main": [
+        {
+          "n": 5,
+          "color": "綠",
+          "elem": "土"
+        },
+        {
+          "n": 8,
+          "color": "紅",
+          "elem": "木"
+        },
+        {
+          "n": 11,
+          "color": "綠",
+          "elem": "水"
+        },
+        {
+          "n": 34,
+          "color": "紅",
+          "elem": "金"
+        },
+        {
+          "n": 35,
+          "color": "紅",
+          "elem": "土"
+        },
+        {
+          "n": 43,
+          "color": "綠",
+          "elem": "木"
+        }
+      ],
+      "special": {
+        "n": 21,
+        "color": "綠",
+        "elem": "水"
+      },
+      "source": "public_github_csv"
+    },
+    {
+      "draw_id": "26/128",
+      "draw_date": "2026-12-05",
+      "main": [
+        {
+          "n": 15,
+          "color": "藍",
+          "elem": "土"
+        },
+        {
+          "n": 23,
+          "color": "紅",
+          "elem": "木"
+        },
+        {
+          "n": 25,
+          "color": "藍",
+          "elem": "土"
+        },
+        {
+          "n": 28,
+          "color": "綠",
+          "elem": "木"
+        },
+        {
+          "n": 39,
+          "color": "綠",
+          "elem": "金"
+        },
+        {
+          "n": 40,
+          "color": "紅",
+          "elem": "土"
+        }
+      ],
+      "special": {
+        "n": 29,
+        "color": "紅",
+        "elem": "金"
+      },
+      "source": "public_github_csv"
+    },
+    {
+      "draw_id": "26/127",
+      "draw_date": "2026-12-03",
+      "main": [
+        {
+          "n": 1,
+          "color": "紅",
+          "elem": "水"
+        },
+        {
+          "n": 2,
+          "color": "紅",
+          "elem": "火"
+        },
+        {
+          "n": 3,
+          "color": "藍",
+          "elem": "木"
+        },
+        {
+          "n": 6,
+          "color": "綠",
+          "elem": "水"
+        },
+        {
+          "n": 10,
+          "color": "藍",
+          "elem": "土"
+        },
+        {
+          "n": 17,
+          "color": "綠",
+          "elem": "火"
+        }
+      ],
+      "special": {
+        "n": 46,
+        "color": "紅",
+        "elem": "水"
+      },
+      "source": "public_github_csv"
+    },
+    {
+      "draw_id": "26/126",
+      "draw_date": "2026-12-01",
+      "main": [
+        {
+          "n": 9,
+          "color": "藍",
+          "elem": "金"
+        },
+        {
+          "n": 25,
+          "color": "藍",
+          "elem": "土"
+        },
+        {
+          "n": 33,
+          "color": "綠",
+          "elem": "木"
+        },
+        {
+          "n": 38,
+          "color": "綠",
+          "elem": "木"
+        },
+        {
+          "n": 42,
+          "color": "藍",
+          "elem": "火"
+        },
+        {
+          "n": 49,
+          "color": "綠",
+          "elem": "金"
+        }
+      ],
+      "special": {
+        "n": 11,
+        "color": "綠",
+        "elem": "水"
+      },
+      "source": "public_github_csv"
+    },
+    {
+      "draw_id": "26/125",
+      "draw_date": "2026-11-28",
+      "main": [
+        {
+          "n": 17,
+          "color": "綠",
+          "elem": "火"
+        },
+        {
+          "n": 18,
+          "color": "紅",
+          "elem": "木"
+        },
+        {
+          "n": 22,
+          "color": "綠",
+          "elem": "火"
+        },
+        {
+          "n": 23,
+          "color": "紅",
+          "elem": "木"
+        },
+        {
+          "n": 35,
+          "color": "紅",
+          "elem": "土"
+        },
+        {
+          "n": 40,
+          "color": "紅",
+          "elem": "土"
+        }
+      ],
+      "special": {
+        "n": 13,
+        "color": "紅",
+        "elem": "木"
+      },
+      "source": "public_github_csv"
+    },
+    {
+      "draw_id": "26/124",
+      "draw_date": "2026-11-24",
+      "main": [
+        {
+          "n": 1,
+          "color": "紅",
+          "elem": "水"
+        },
+        {
+          "n": 20,
+          "color": "藍",
+          "elem": "土"
+        },
+        {
+          "n": 26,
+          "color": "藍",
+          "elem": "水"
+        },
+        {
+          "n": 28,
+          "color": "綠",
+          "elem": "木"
+        },
+        {
+          "n": 35,
+          "color": "紅",
+          "elem": "土"
+        },
+        {
+          "n": 41,
+          "color": "藍",
+          "elem": "水"
+        }
+      ],
+      "special": {
+        "n": 36,
+        "color": "藍",
+        "elem": "水"
+      },
+      "source": "public_github_csv"
+    },
+    {
+      "draw_id": "26/123",
+      "draw_date": "2026-11-19",
+      "main": [
+        {
+          "n": 12,
+          "color": "紅",
+          "elem": "火"
+        },
+        {
+          "n": 18,
+          "color": "紅",
+          "elem": "木"
+        },
+        {
+          "n": 32,
+          "color": "綠",
+          "elem": "火"
+        },
+        {
+          "n": 45,
+          "color": "紅",
+          "elem": "土"
+        },
+        {
+          "n": 47,
+          "color": "藍",
+          "elem": "火"
+        },
+        {
+          "n": 49,
+          "color": "綠",
+          "elem": "金"
+        }
+      ],
+      "special": {
+        "n": 41,
+        "color": "藍",
+        "elem": "水"
+      },
+      "source": "public_github_csv"
+    }
+  ],
+  "draw_label": "新年金多寶",
+  "static_snapshot": true
+}
