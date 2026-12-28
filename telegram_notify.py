@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 import urllib.error
 import urllib.request
@@ -106,11 +107,16 @@ def main() -> None:
     parser.add_argument("--dry-run", action="store_true", help="僅列印訊息，不實際發送")
     args = parser.parse_args()
 
-    env = load_env_file(Path(args.env_file))
-    token = env.get("TELEGRAM_BOT_TOKEN", "")
-    chat_id = env.get("TELEGRAM_CHAT_ID", "")
+    env_token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    env_chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if env_token and env_chat_id:
+        token, chat_id = env_token, env_chat_id
+    else:
+        env = load_env_file(Path(args.env_file))
+        token = env_token or env.get("TELEGRAM_BOT_TOKEN", "")
+        chat_id = env_chat_id or env.get("TELEGRAM_CHAT_ID", "")
     if not token or not chat_id:
-        raise ValueError(".env 缺少 TELEGRAM_BOT_TOKEN 或 TELEGRAM_CHAT_ID")
+        raise ValueError("缺少 TELEGRAM_BOT_TOKEN 或 TELEGRAM_CHAT_ID（請設定環境變數或提供 .env 檔）")
 
     history = load_history()
     fetch_note = "使用本地 CSV"
