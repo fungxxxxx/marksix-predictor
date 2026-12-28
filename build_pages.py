@@ -49,9 +49,9 @@ def build_pages(
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="建置 GitHub Pages 靜態 Dashboard")
     parser.add_argument("--seed-text", type=str, default="六合彩順遂")
-    parser.add_argument("--draw-id", type=str, default="27/001")
-    parser.add_argument("--draw-date", type=str, default="2027-01-02")
-    parser.add_argument("--label", type=str, default="新年金多寶")
+    parser.add_argument("--draw-id", type=str, default="", help="留空時自動推斷下一期期號")
+    parser.add_argument("--draw-date", type=str, default="", help="留空時自動推斷下一期日期 (YYYY-MM-DD)")
+    parser.add_argument("--label", type=str, default="")
     args = parser.parse_args()
     build_pages(
         seed_text=args.seed_text,
